@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../reset.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="../index.css" />
+    <link rel="stylesheet" href="../header.css" />
+    <link rel="stylesheet" href="../detials/breadcrumb.css" />
+    <link rel="stylesheet" href="../buy-now/shopping-cart.css" />
+    <link rel="stylesheet" href="../buy-now/shopping-card.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="header-logo-container">
+          <div class="header-logo-image">
+            <img src="../assets/car-logo.svg" alt="logo" />
+          </div>
+          <h2 class="header-logo-title">AutoDealer</h2>
+        </div>
+        <nav class="header-menu" role="navigation" aria-label="Main navigation">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li>
+              <a href="../inventory/inventory.html" aria-label="Inventory"
+                >Inventory</a
+              >
+            </li>
+            <li><a href="#">Finance</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-buttons-container">
+          <div class="header-buttons-container-search">
+            <img src="../assets/search-btn.svg" alt="search-btn" />
+          </div>
+
+          <div class="header-buttons-container-heart">
+            <img src="../assets/heart.svg" alt="heart" />
+          </div>
+
+          <button class="header-buttons-container-button">
+            <p>Sign in</p>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <breadcrumb>
+        <div class="breadcrumb-container" aria-label="Breadcrumb">
+          <ul class="breadcrumb-list">
+            <li>
+              <a href="../index.html" style="color: rgba(79, 70, 229, 1)"
+                >Home</a
+              >
+            </li>
+            <li class="breadcrumb-sep">›</li>
+            <li>
+              <a
+                href="../inventory/inventory.html"
+                style="color: rgba(79, 70, 229, 1)"
+                >Inventory</a
+              >
+            </li>
+            <li class="breadcrumb-sep">›</li>
+            <li>Shopping Cart</li>
+          </ul>
+        </div>
+      </breadcrumb>
+      <section class="buynow-main-section">
+        <section class="shopping-cart-section">
+          <div class="shopping-cart-container">
+            <div class="shopping-cart-header">
+              <h1 class="shopping-cart-title">Shopping Cart</h1>
+              <div class="shopping-cart-count">
+                <div class="count-dot"></div>
+                <span class="count-text">3 Items</span>
+              </div>
+            </div>
+
+            <div class="shopping-cart-items">
+              <!-- Car Item 1 - Toyota Camry -->
+              <div class="cart-item">
+                <div
+                  class="cart-item-image"
+                  style="background-image: url('../assets/buy-now-camry.png')"
+                ></div>
+
+                <div class="cart-item-content">
+                  <div class="cart-item-header">
+                    <h3 class="cart-item-title">2024 Toyota Camry LE</h3>
+                    <button class="remove-item-btn" aria-label="Remove item">
+                      <img src="../assets/buy-now-x.svg" alt="Remove" />
+                    </button>
+                  </div>
+                  <div class="cart-item-badges">
+                    <span class="badge badge-certified">Certified</span>
+                    <span class="badge badge-low-miles">Low Miles</span>
+                  </div>
+                  <div class="cart-item-specs">
+                    <div class="spec-item">
+                      <img src="../assets/miles.svg" alt="Miles" />
+                      <span>25,000 miles</span>
+                    </div>
+                    <div class="spec-item">
+                      <img
+                        src="../assets/buy-now-automatic.svg"
+                        alt="Transmission"
+                      />
+                      <span>Automatic</span>
+                    </div>
+                    <div class="spec-item">
+                      <img src="../assets/fwd.svg" alt="Drive Type" />
+                      <span>FWD</span>
+                    </div>
+                  </div>
+                  <div class="cart-item-bottom">
+                    <div class="quantity-selector">
+                      <label for="quantity-camry">Quantity:</label>
+                      <div class="quantity-controls">
+                        <button class="quantity-btn minus">-</button>
+                        <input
+                          type="number"
+                          id="quantity-camry"
+                          value="1"
+                          min="1"
+                        />
+                        <button class="quantity-btn plus">+</button>
+                      </div>
+                    </div>
+                    <div class="price-info">
+                      <div class="total-price">$24,995</div>
+                      <div class="monthly-payment">Est. $399/mo</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Car Item 2 - Honda CR-V -->
+              <div class="cart-item">
+                <div
+                  class="cart-item-image"
+                  style="background-image: url('../assets/buy-now-honda.png')"
+                ></div>
+                <div class="cart-item-content">
+                  <div class="cart-item-header">
+                    <h3 class="cart-item-title">2023 Honda CR-V EX</h3>
+                    <button class="remove-item-btn" aria-label="Remove item">
+                      <img src="../assets/buy-now-x.svg" alt="Remove" />
+                    </button>
+                  </div>
+                  <div class="cart-item-badges">
+                    <span class="badge badge-certified">Certified</span>
+                    <span class="badge badge-popular">Popular</span>
+                  </div>
+                  <div class="cart-item-specs">
+                    <div class="spec-item">
+                      <img src="../assets/miles.svg" alt="Miles" />
+                      <span>18,500 miles</span>
+                    </div>
+                    <div class="spec-item">
+                      <img
+                        src="../assets/buy-now-automatic.svg"
+                        alt="Transmission"
+                      />
+                      <span>CVT</span>
+                    </div>
+                    <div class="spec-item">
+                      <img src="../assets/fwd.svg" alt="Drive Type" />
+                      <span>AWD</span>
+                    </div>
+                  </div>
+                  <div class="cart-item-bottom">
+                    <div class="quantity-selector">
+                      <label for="quantity-honda">Quantity:</label>
+                      <div class="quantity-controls">
+                        <button class="quantity-btn minus">-</button>
+                        <input
+                          type="number"
+                          id="quantity-honda"
+                          value="1"
+                          min="1"
+                        />
+                        <button class="quantity-btn plus">+</button>
+                      </div>
+                    </div>
+                    <div class="price-info">
+                      <div class="total-price">$28,750</div>
+                      <div class="monthly-payment">Est. $459/mo</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Car Item 3 - Tesla Model 3 -->
+              <div class="cart-item">
+                <div
+                  class="cart-item-image"
+                  style="background-image: url('../assets/buy-now-tesla.png')"
+                ></div>
+                <div class="cart-item-content">
+                  <div class="cart-item-header">
+                    <h3 class="cart-item-title">2024 Tesla Model 3</h3>
+                    <button class="remove-item-btn" aria-label="Remove item">
+                      <img src="../assets/buy-now-x.svg" alt="Remove" />
+                    </button>
+                  </div>
+                  <div class="cart-item-badges">
+                    <span class="badge badge-electric">Electric</span>
+                    <span class="badge badge-premium">Premium</span>
+                  </div>
+                  <div class="cart-item-specs">
+                    <div class="spec-item">
+                      <img src="../assets/miles.svg" alt="Miles" />
+                      <span>12,000 miles</span>
+                    </div>
+                    <div class="spec-item">
+                      <img src="../assets/electric-blue.svg" alt="Electric" />
+                      <span>Electric</span>
+                    </div>
+                    <div class="spec-item">
+                      <img src="../assets/fwd.svg" alt="Drive Type" />
+                      <span>RWD</span>
+                    </div>
+                  </div>
+                  <div class="cart-item-bottom">
+                    <div class="quantity-selector">
+                      <label for="quantity-tesla">Quantity:</label>
+                      <div class="quantity-controls">
+                        <button class="quantity-btn minus">-</button>
+                        <input
+                          type="number"
+                          id="quantity-tesla"
+                          value="1"
+                          min="1"
+                        />
+                        <button class="quantity-btn plus">+</button>
+                      </div>
+                    </div>
+                    <div class="price-info">
+                      <div class="total-price">$42,990</div>
+                      <div class="monthly-payment">Est. $689/mo</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="shopping-cart-actions">
+              <button class="continue-shopping-btn">
+                <img
+                  src="../assets/buy-now-left-vector.svg"
+                  alt="left vector"
+                />
+                <a
+                  href="../inventory/inventory.html"
+                  style="text-decoration: none; color: rgba(79, 70, 229, 1)"
+                  >Continue Shopping</a
+                >
+              </button>
+              <a href="#" class="clear-cart-link">
+                <img src="../assets/clear-red.svg" alt="Clear Cart" />
+                <span>Clear Cart</span>
+              </a>
+            </div>
+          </div>
+        </section>
+        <section class="order-summary-section">
+          <div class="order-card">
+            <div class="order-card-header">
+              <div class="order-card-title-left">
+                <img src="../assets/buy-now-order.svg" alt="summary" />
+                <h2>Order Summary</h2>
+              </div>
+            </div>
+
+            <div class="order-breakdown">
+              <div class="row">
+                <span class="label">Subtotal (3 items)</span>
+                <span class="value">$96,735</span>
+              </div>
+              <div class="row">
+                <span class="label">Documentation Fee</span>
+                <span class="value">$299</span>
+              </div>
+              <div class="row">
+                <span class="label">Tax (estimated)</span>
+                <span class="value">$7,738</span>
+              </div>
+            </div>
+
+            <div class="order-total">
+              <div class="row total-row">
+                <span class="total-label">Total</span>
+                <span class="total-value">$104,772</span>
+              </div>
+              <p class="monthly-note">Est. monthly payment: $1,547/mo</p>
+            </div>
+
+            <div class="order-actions">
+              <button class="primary-action">
+                <img src="../assets/buy-now-proceed.svg" alt="proceed" />
+                <span>Proceed to Checkout</span>
+              </button>
+              <button class="secondary-action">
+                <img src="../assets/buy-now-quote.svg" alt="quote" />
+                <span>Get Financing Quote</span>
+              </button>
+            </div>
+
+            <div class="order-info success">
+              <div class="info-icon">
+                <img src="../assets/buy-now-safety-green.svg" alt="secure" />
+              </div>
+              <div class="info-texts">
+                <h4>Secure Checkout</h4>
+                <p>
+                  Your payment information is protected with 256-bit SSL
+                  encryption.
+                </p>
+              </div>
+            </div>
+
+            <div class="order-info help">
+              <div class="info-icon">
+                <img src="../assets/buy-now-support.svg" alt="help" />
+              </div>
+              <div class="info-texts">
+                <h4>Need Help?</h4>
+                <p>Call our sales team at (555) 123-4567</p>
+                <p>Mon-Fri 9AM-8PM, Sat-Sun 10AM-6PM</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>

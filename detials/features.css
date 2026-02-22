@@ -1,0 +1,145 @@
+@media (min-width: 320px) {
+  .features-container {
+    padding: 22px 0px;
+    max-width: 100%;
+  }
+
+  .features-main-title {
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: rgba(17, 24, 39, 1);
+    text-align: left;
+    padding-left: 17px;
+  }
+
+  .features-categories {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 30px;
+  }
+
+  .feature-category {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+  }
+
+  .feature-category-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .feature-category-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .feature-category-icon img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .safety-icon {
+    background: rgba(254, 226, 226, 1);
+  }
+
+  .technology-icon {
+    background: rgba(219, 234, 254, 1);
+  }
+
+  .comfort-icon {
+    background: rgba(255, 237, 213, 1);
+  }
+
+  .feature-category-title {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: rgba(17, 24, 39, 1);
+    margin: 0;
+  }
+
+  .feature-list {
+    list-style: none;
+    padding-top: 8px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  .feature-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .feature-text {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: rgba(17, 24, 39, 1);
+
+    padding-left: 2px;
+  }
+}
+
+@media (min-width: 450px) {
+  .features-container {
+    padding: 30px 2px;
+  }
+}
+
+@media (min-width: 800px) {
+  .features-container {
+    padding: 31px 6px;
+  }
+
+  .features-categories {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .features-container {
+    max-width: 1216px;
+    margin: 0 auto;
+    padding: 17px 15px;
+  }
+
+  .features-categories {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+
+  .features-main-title {
+    margin-top: 8px;
+    margin-left: 3px;
+  }
+}
+
+@media (min-width: 1920px) {
+  .features-container {
+    max-width: 1280px;
+    padding: 24px 15px;
+  }
+}

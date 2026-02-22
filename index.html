@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoDealer - Find Your Perfect Car</title>
+    <link rel="stylesheet" href="./reset.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./index.css" />
+    <link rel="stylesheet" href="./header.css" />
+    <link rel="stylesheet" href="./hero-section.css" />
+    <link rel="stylesheet" href="./search-section.css" />
+    <link rel="stylesheet" href="./category-section.css" />
+    <link rel="stylesheet" href="./featured-vehicles.css" />
+    <link rel="stylesheet" href="./trade-section.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="header-logo-container" aria-label="Logo container">
+          <div class="header-logo-image">
+            <img
+              src="./assets/car-logo.svg"
+              alt="logo"
+              aria-label="Logo image"
+            />
+          </div>
+          <h2 class="header-logo-title">AutoDealer</h2>
+        </div>
+        <nav class="header-menu" role="navigation" aria-label="Main navigation">
+          <ul>
+            <li>
+              <a href="./index.html" class="active" aria-label="Home">Home</a>
+            </li>
+            <li>
+              <a href="./inventory/inventory.html" aria-label="Inventory"
+                >Inventory</a
+              >
+            </li>
+            <li><a href="#">Finance</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-buttons-container" aria-label="Buttons container">
+          <div
+            class="header-buttons-container-search"
+            aria-label="Search button container"
+          >
+            <img
+              src="./assets/search-btn.svg"
+              alt="search-btn"
+              aria-label="Search button image"
+            />
+          </div>
+
+          <div
+            class="header-buttons-container-heart"
+            aria-label="Heart button container"
+          >
+            <img
+              src="./assets/heart.svg"
+              alt="heart"
+              aria-label="Heart button image"
+            />
+          </div>
+
+          <button
+            class="header-buttons-container-button"
+            aria-label="Sign in button"
+          >
+            <p>Sign in</p>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero-section">
+        <div class="hero-section-container">
+          <div class="hero-section-content">
+            <div class="hero-section-container-title">
+              <h1 class="hero-section-container-title-text">
+                Find Your
+                <span class="hero-section-container-title-text-span"
+                  >Perfect
+                </span>
+              </h1>
+              <span class="hero-section-container-title-text-span-2"
+                >Car Today</span
+              >
+            </div>
+            <div class="hero-section-container-description">
+              <p class="hero-section-container-description-text">
+                Browse thousands of quality vehicles from trusted dealers. Get
+                the best deals on new and used cars with our advanced search
+                technology.
+              </p>
+            </div>
+            <div class="hero-section-buttons">
+              <button class="hero-section-container-button">
+                <img src="./assets/search-white.svg" alt="search-white" />
+                <p>Browse Cars</p>
+              </button>
+              <button class="hero-section-container-button">
+                <img src="./assets/dollar.svg" alt="dollar-gray" />
+                <p>Sell Your Car</p>
+              </button>
+            </div>
+          </div>
+          <div class="hero-section-image">
+            <img src="./assets/hero-image-1024.png" alt="hero-section-image" />
+          </div>
+        </div>
+      </section>
+
+      <section class="search-section" aria-label="Search section">
+        <div class="search-section-container">
+          <div class="search-cars-card">
+            <div class="search-cars-header">
+              <div class="filter-icon">
+                <img src="./assets/search.svg" alt="filter" />
+              </div>
+              <h3 class="search-cars-title">Search Cars</h3>
+            </div>
+
+            <div class="search-form">
+              <form class="form-group">
+                <label for="make" class="form-label">Make</label>
+                <input
+                  type="text"
+                  id="make"
+                  class="form-input"
+                  placeholder="All Makes"
+                />
+              </form>
+
+              <form class="form-group">
+                <label for="model" class="form-label">Model</label>
+                <input
+                  type="text"
+                  id="model"
+                  class="form-input"
+                  placeholder="All Models"
+                />
+              </form>
+
+              <form class="form-group">
+                <label for="price" class="form-label">Price Range</label>
+                <input
+                  type="text"
+                  id="price"
+                  class="form-input"
+                  placeholder="Any Price"
+                />
+              </form>
+
+              <button class="search-button">
+                <img src="./assets/search-btn-white.svg" alt="search-white" />
+                <span>Search</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="category-section" aria-label="Browse by Category section">
+        <div class="category-section-container">
+          <div class="category-section-header">
+            <h2 class="category-section-title">Browse by Category</h2>
+            <p class="category-section-subtitle">
+              Find the perfect vehicle type for your lifestyle
+            </p>
+          </div>
+
+          <div class="category-cards">
+            <div class="category-card">
+              <div class="category-card-icon sedan-icon">
+                <img src="./assets/sedan.svg" alt="sedan-icon" />
+              </div>
+              <div class="category-card-content">
+                <h3 class="category-card-title">Sedans</h3>
+                <p class="category-card-description">
+                  Comfortable and fuel-efficient vehicles perfect for daily
+                  commuting
+                </p>
+                <div class="category-card-link-container sedan-link">
+                  <a
+                    href="#"
+                    class="category-card-link"
+                    aria-label="1,234 vehicles"
+                    >1,234 vehicles</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="category-card">
+              <div class="category-card-icon suv-icon">
+                <img src="./assets/suv.svg" alt="suv-icon" />
+              </div>
+              <div class="category-card-content">
+                <h3 class="category-card-title">SUVs</h3>
+                <p class="category-card-description">
+                  Spacious and versatile family vehicles for all adventures
+                </p>
+                <div class="category-card-link-container suv-link">
+                  <a
+                    href="#"
+                    class="category-card-link"
+                    aria-label="856 vehicles"
+                    >856 vehicles</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="category-card">
+              <div class="category-card-icon electric-icon">
+                <img src="./assets/electric.svg" alt="electric-icon" />
+              </div>
+              <div class="category-card-content">
+                <h3 class="category-card-title">Electric</h3>
+                <p class="category-card-description">
+                  Eco-friendly and modern vehicles for sustainable driving
+                </p>
+                <div class="category-card-link-container electric-link">
+                  <a
+                    href="#"
+                    class="category-card-link"
+                    aria-label="342 vehicles"
+                    >342 vehicles</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="featured-vehicles" aria-label="Featured vehicles section">
+        <div class="featured-vehicles-container">
+          <div class="featured-vehicles-header">
+            <h2 class="featured-vehicles-title">Featured Vehicles</h2>
+            <p class="featured-vehicles-subtitle">
+              Hand-picked cars with exceptional value and quality
+            </p>
+          </div>
+
+          <div class="featured-vehicles-cards">
+            <div class="vehicle-card">
+              <div class="vehicle-card-image">
+                <div class="vehicle-tag featured-tag">Featured</div>
+                <button class="vehicle-favorite-btn">
+                  <img src="./assets/heart.svg" alt="Add to favorites" />
+                </button>
+                <img src="./assets/camry-main.png" alt="2024 Toyota Camry LE" />
+              </div>
+              <div class="vehicle-card-content">
+                <h3 class="vehicle-model">2024 Toyota Camry LE</h3>
+                <div class="vehicle-specs">
+                  <img src="./assets/miles.svg" alt="miles-icon" />
+                  <span>25,000 miles</span>
+                  <span>•</span>
+                  <img src="./assets/automatic.svg" alt="automatic-icon" />
+                  <span>Automatic</span>
+                  <span>•</span>
+                  <img src="./assets/fwd.svg" alt="drive-icon" />
+                  <span>FWD</span>
+                </div>
+                <div class="vehicle-price-payment-container">
+                  <div class="vehicle-price">$24,995</div>
+                  <div class="vehicle-payment">Est. $399/mo</div>
+                </div>
+
+                <button class="vehicle-details-btn">View Details</button>
+              </div>
+            </div>
+
+            <div class="vehicle-card">
+              <div class="vehicle-card-image">
+                <div class="vehicle-tag popular-tag">Popular</div>
+                <button class="vehicle-favorite-btn">
+                  <img src="./assets/heart.svg" alt="Add to favorites" />
+                </button>
+                <img src="./assets/honda-main.png" alt="2023 Honda CR-V EX" />
+              </div>
+              <div class="vehicle-card-content">
+                <h3 class="vehicle-model">2023 Honda CR-V EX</h3>
+                <div class="vehicle-specs">
+                  <img src="./assets/miles.svg" alt="miles-icon" />
+                  <span>18,500 miles</span>
+                  <span>•</span>
+                  <img src="./assets/automatic.svg" alt="cvt-icon" />
+                  <span>CVT</span>
+                  <span>•</span>
+                  <img src="./assets/fwd.svg" alt="drive-icon" />
+                  <span>AWD</span>
+                </div>
+                <div class="vehicle-price-payment-container">
+                  <div class="vehicle-price">$28,750</div>
+                  <div class="vehicle-payment">Est. $459/mo</div>
+                </div>
+                <button class="vehicle-details-btn">View Details</button>
+              </div>
+            </div>
+
+            <div class="vehicle-card">
+              <div class="vehicle-card-image">
+                <div class="vehicle-tag electric-tag">Electric</div>
+                <button class="vehicle-favorite-btn">
+                  <img src="./assets/heart.svg" alt="Add to favorites" />
+                </button>
+                <img src="./assets/tesla-main.png" alt="2024 Tesla Model 3" />
+              </div>
+              <div class="vehicle-card-content">
+                <h3 class="vehicle-model">2024 Tesla Model 3</h3>
+                <div class="vehicle-specs">
+                  <img src="./assets/miles.svg" alt="miles-icon" />
+                  <span>12,000 miles</span>
+                  <span>•</span>
+                  <img src="./assets/electric-blue.svg" alt="electric-icon" />
+                  <span>Electric</span>
+                  <span>•</span>
+                  <img src="./assets/fwd.svg" alt="drive-icon" />
+                  <span>RWD</span>
+                </div>
+                <div class="vehicle-price-payment-container">
+                  <div class="vehicle-price">$42,990</div>
+                  <div class="vehicle-payment">Est. $689/mo</div>
+                </div>
+                <button class="vehicle-details-btn">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trade-in-section" aria-label="Trade-in section">
+        <div class="trade-in-section-container">
+          <div class="special-deals-header">
+            <h2 class="special-deals-title">Special Deals</h2>
+            <p class="special-deals-subtitle">
+              Limited time offers you don't want to miss
+            </p>
+          </div>
+
+          <div class="special-deals-cards">
+            <div class="deal-card financing-card">
+              <div class="deal-card-icon-container">
+                <div class="percent-icon">
+                  <img src="./assets/percent.svg" alt="percent-icon" />
+                </div>
+                <div class="deal-card-title-container">
+                  <h3 class="deal-card-title">0% APR Financing</h3>
+                </div>
+              </div>
+              <div class="deal-card-content">
+                <p class="deal-card-description">
+                  Get 0% APR financing for qualified buyers on select new
+                  vehicles. Limited time offer with approved credit.
+                </p>
+                <button class="deal-card-button">
+                  <img src="./assets/right-arrow.svg" alt="Learn More" />
+                  <span>Learn More</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="deal-card trade-in-card">
+              <div class="trade-in-card-icon-container">
+                <img src="./assets/trade.svg" alt="Trade-in icon" />
+              </div>
+              <div class="trade-in-card-content">
+                <h3 class="trade-in-card-title">Trade-In Bonus</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

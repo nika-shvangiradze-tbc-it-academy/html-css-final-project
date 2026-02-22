@@ -1,0 +1,296 @@
+@media (min-width: 320px) {
+  .trade-in-section {
+    padding: 100px 0;
+    background-color: rgba(249, 250, 251, 1);
+  }
+
+  .trade-in-section-container {
+    max-width: 1216px;
+    margin: 0 auto;
+    padding: 0 12px;
+  }
+
+  .special-deals-header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  .special-deals-title {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: rgba(17, 24, 39, 1);
+
+    margin-bottom: 15px;
+  }
+
+  .special-deals-subtitle {
+    font-size: 20px;
+    font-weight: 400;
+    color: rgba(75, 85, 99, 1);
+    margin: 0;
+    line-height: 28px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+  }
+
+  .special-deals-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+
+    margin: 0 auto;
+  }
+
+  .deal-card {
+    border-radius: 16px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    box-shadow: 0px 8px 10px -6px rgba(0, 0, 0, 0.1),
+      0px 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .deal-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .financing-card {
+    background: linear-gradient(135deg, #111827 0%, #1f2937 100%);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .deal-card-icon-container {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    backdrop-filter: blur(4px);
+  }
+
+  .percent-icon {
+    width: 61.63px;
+    height: 64px;
+    border-radius: 16px;
+    backdrop-filter: blur(4px);
+    padding-right: 16px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 12px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  .deal-card-title-container {
+    width: 260px;
+    height: 72px;
+    padding-right: 20px;
+    margin-left: 16px;
+  }
+
+  .deal-card-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .deal-card-title {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin-bottom: 12px;
+    color: rgba(255, 255, 255, 1);
+  }
+
+  .deal-card-description {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 29.25px;
+    margin-bottom: 33px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+    color: rgba(209, 213, 219, 1);
+  }
+
+  .deal-card-button {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 8px;
+    width: 178px;
+    height: 48px;
+    padding: 12px 32px;
+    border-radius: 12px;
+
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: auto;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 1);
+  }
+
+  .deal-card-button img {
+    width: 16px;
+    height: 16px;
+  }
+
+  .trade-in-card {
+    background: linear-gradient(135deg, #eef2ff 0%, #faf5ff 100%);
+
+    border: 1px solid rgba(224, 231, 255, 1);
+    box-shadow: 0px 8px 10px -6px rgba(0, 0, 0, 0.1),
+      0px 20px 25px -5px rgba(0, 0, 0, 0.1);
+    padding: 41px 41px 65px 41px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    text-align: center;
+  }
+
+  .trade-in-card-icon-container {
+    background: linear-gradient(90deg, #6366f1 0%, #a855f7 100%);
+
+    border-radius: 16px;
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .trade-in-card-icon-container img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .trade-in-card-content {
+    padding-left: 16px;
+  }
+
+  .trade-in-card-title {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: rgba(17, 24, 39, 1);
+  }
+
+  .deal-card-button:hover {
+    background: rgba(243, 244, 246, 1);
+    transform: translateX(1px);
+  }
+}
+
+@media (min-width: 450px) {
+  .deal-card-title-container {
+    padding-right: 116.46px;
+  }
+  .trade-in-section {
+    padding: 81px 3px;
+  }
+
+  .deal-card {
+    padding: 44px;
+  }
+
+  .trade-in-card {
+    padding: 36px 44px 44px 44px;
+  }
+}
+
+@media (min-width: 800px) {
+  .trade-in-section {
+    padding: 120px 0;
+  }
+  .deal-card-title-container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    align-items: center;
+    justify-content: left;
+    padding-right: 0px;
+    vertical-align: middle;
+  }
+}
+
+@media (min-width: 1024px) {
+  .trade-in-section {
+    padding: 170px 0;
+  }
+
+  .special-deals-cards {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    margin: 0 auto;
+    gap: 40px;
+  }
+
+  .deal-card {
+    flex: 1;
+    max-width: 460px;
+  }
+
+  .deal-card-button {
+    margin-top: -5px;
+  }
+
+  .financing-card {
+    padding: 40px;
+  }
+
+  .trade-in-card {
+    padding-top: 40px;
+
+    align-items: start;
+    text-align: start;
+  }
+
+  .trade-in-card-content {
+    padding-top: 12px;
+  }
+
+  @media (min-width: 1920px) {
+    .trade-in-section {
+      padding: 150px 10px;
+    }
+
+    .trade-in-section-container {
+      padding: 0px 5px;
+    }
+    .special-deals-cards {
+      gap: 40px;
+    }
+
+    .deal-card {
+      flex: 1;
+      max-width: 592px;
+    }
+  }
+}

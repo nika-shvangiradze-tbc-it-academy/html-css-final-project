@@ -1,0 +1,499 @@
+.featured-vehicles {
+  background-color: #ffffff;
+  font-family: "Inter", sans-serif;
+}
+
+.featured-vehicles-container {
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+.featured-vehicles-header {
+  text-align: center;
+}
+
+.featured-vehicles-title {
+  font-weight: 700;
+  color: rgba(17, 24, 39, 1);
+  letter-spacing: 0%;
+  vertical-align: middle;
+  margin: 0;
+}
+
+.featured-vehicles-subtitle {
+  font-weight: 400;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: rgba(75, 85, 99, 1);
+}
+
+.vehicle-card {
+  background: rgba(255, 255, 255, 1);
+  overflow: hidden;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.vehicle-card-image {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.vehicle-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.vehicle-tag {
+  position: absolute;
+  font-weight: 600;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  z-index: 2;
+  color: rgba(255, 255, 255, 1);
+}
+
+.featured-tag {
+  background: rgba(34, 197, 94, 1);
+}
+
+.popular-tag {
+  background: rgba(59, 130, 246, 1);
+}
+
+.electric-tag {
+  background: rgba(234, 179, 8, 1);
+}
+
+.vehicle-favorite-btn {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 2;
+}
+
+.vehicle-favorite-btn:hover {
+  background: #ffffff;
+}
+
+.vehicle-model {
+  font-weight: 700;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: rgba(17, 24, 39, 1);
+  margin: 0;
+}
+
+.vehicle-specs {
+  display: flex;
+  align-items: center;
+  font-weight: 400;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: rgba(75, 85, 99, 1);
+}
+
+.vehicle-price-payment-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.vehicle-price {
+  font-weight: 700;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: rgba(17, 24, 39, 1);
+}
+
+.vehicle-payment {
+  background: rgba(243, 244, 246, 1);
+  border-radius: 9999px;
+  font-weight: 400;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: rgba(107, 114, 128, 1);
+}
+
+.vehicle-details-btn {
+  width: 100%;
+  background: linear-gradient(90deg, #4f46e5 0%, #9333ea 100%);
+  color: rgba(255, 255, 255, 1);
+  border: none;
+  font-weight: 600;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.vehicle-details-btn:hover {
+  background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+  box-shadow: 0 2px 8px rgba(139, 92, 246, 0.3);
+}
+
+.vehicle-favorite-btn:hover img {
+  content: url("./assets/red-heart.svg");
+}
+
+@media (min-width: 320px) {
+  .featured-vehicles {
+    padding: 8px 4px;
+  }
+
+  .featured-vehicles-container {
+    padding: 0 12px;
+  }
+
+  .featured-vehicles-header {
+    margin-bottom: 32px;
+  }
+
+  .featured-vehicles-title {
+    font-size: 24px;
+    line-height: 28px;
+    margin-bottom: 12px;
+  }
+
+  .featured-vehicles-subtitle {
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .featured-vehicles-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .vehicle-card {
+    border-radius: 12px;
+    box-shadow: 0px 2px 4px -2px rgba(0, 0, 0, 0.1),
+      0px 4px 8px -2px rgba(0, 0, 0, 0.1);
+  }
+
+  .vehicle-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  .vehicle-card-image {
+    height: 180px;
+  }
+
+  .vehicle-card:hover .vehicle-card-image img {
+    transform: scale(1.03);
+  }
+
+  .vehicle-tag {
+    top: 12px;
+    left: 12px;
+    padding: 2px 8px;
+    border-radius: 16px;
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  .vehicle-favorite-btn {
+    top: 12px;
+    right: 12px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .vehicle-favorite-btn:hover {
+    transform: scale(1.05);
+  }
+
+  .vehicle-favorite-btn img {
+    width: 16px;
+    height: 16px;
+  }
+
+  .vehicle-card-content {
+    padding: 16px;
+  }
+
+  .vehicle-model {
+    font-size: 18px;
+    line-height: 24px;
+    margin-bottom: 8px;
+  }
+
+  .vehicle-specs {
+    gap: 6px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .vehicle-price-payment-container {
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+
+  .vehicle-price {
+    font-size: 24px;
+    line-height: 28px;
+  }
+
+  .vehicle-payment {
+    padding: 4px 8px;
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  .vehicle-details-btn {
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .vehicle-details-btn:hover {
+    transform: translateY(-1px);
+  }
+}
+
+@media (min-width: 450px) {
+  .featured-vehicles {
+    padding: 77px 0px;
+  }
+
+  .featured-vehicles-container {
+    padding: 0 20px;
+    max-width: 1216px;
+  }
+
+  .featured-vehicles-header {
+    margin-bottom: 62px;
+  }
+
+  .featured-vehicles-title {
+    font-size: 36px;
+    line-height: 40px;
+    margin-bottom: 16px;
+  }
+
+  .featured-vehicles-subtitle {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .featured-vehicles-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .vehicle-card {
+    border-radius: 16px;
+    box-shadow: 0px 4px 6px -4px rgba(0, 0, 0, 0.1),
+      0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+  }
+
+  .vehicle-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  }
+
+  .vehicle-card-image {
+    height: 224px;
+  }
+
+  .vehicle-card:hover .vehicle-card-image img {
+    transform: scale(1.05);
+  }
+
+  .vehicle-tag {
+    top: 16px;
+    left: 16px;
+    padding: 2.5px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .vehicle-favorite-btn {
+    top: 16px;
+    right: 16px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .vehicle-favorite-btn:hover {
+    transform: scale(1.1);
+  }
+
+  .vehicle-favorite-btn img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .vehicle-card-content {
+    padding: 24px;
+  }
+
+  .vehicle-model {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 12px;
+  }
+
+  .vehicle-specs {
+    gap: 8px;
+    margin-bottom: 16px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .vehicle-price-payment-container {
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .vehicle-price {
+    font-size: 30px;
+    line-height: 36px;
+  }
+
+  .vehicle-payment {
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .vehicle-details-btn {
+    border-radius: 12px;
+    padding: 14px 24px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .vehicle-details-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
+  }
+}
+
+@media (min-width: 800px) {
+  .featured-vehicles-container {
+    padding: 0 20px;
+  }
+
+  .featured-vehicles-title {
+    font-size: 40px;
+  }
+
+  .featured-vehicles-subtitle {
+    font-size: 18px;
+  }
+
+  .featured-vehicles-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+  }
+
+  .vehicle-card-image {
+    height: 224px;
+  }
+
+  .vehicle-model {
+    font-size: 22px;
+  }
+
+  .vehicle-price {
+    font-size: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .featured-vehicles {
+    padding: 0px 0px;
+  }
+
+  .featured-vehicles-container {
+    padding: 5px 20px;
+  }
+
+  .featured-vehicles-title {
+    font-size: 36px;
+  }
+
+  .featured-vehicles-subtitle {
+    font-size: 20px;
+  }
+
+  .featured-vehicles-cards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 21px;
+  }
+
+  .vehicle-card-content {
+    padding: 25px 26px 10px 39px;
+  }
+
+  .vehicle-specs {
+    gap: 2px;
+  }
+
+  .vehicle-model {
+    font-size: 20px;
+  }
+
+  .vehicle-price {
+    font-size: 30px;
+  }
+
+  .vehicle-details-btn {
+    padding: 12px 12px;
+    font-size: 18px;
+    margin-top: 5px;
+  }
+
+  .vehicle-tag {
+    top: 12px;
+    left: 25px;
+  }
+}
+
+@media (min-width: 1920px) {
+  .featured-vehicles {
+    padding: 27px 10px;
+  }
+
+  .featured-vehicles-container {
+    padding: 0 5px;
+  }
+
+  .featured-vehicles-cards {
+    gap: 40px;
+  }
+
+  .vehicle-details-btn {
+    width: 334px;
+  }
+
+  .vehicle-tag {
+    top: 12px;
+    left: 13px;
+  }
+
+  .vehicle-specs {
+    gap: 6px;
+  }
+
+  .vehicle-card-content {
+    padding: 24px 20px 10px 26px;
+  }
+}

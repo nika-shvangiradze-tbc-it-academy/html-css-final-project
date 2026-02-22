@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inventory</title>
+    <link rel="stylesheet" href="../reset.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../index.css" />
+    <link rel="stylesheet" href="../header.css" />
+
+    <link rel="stylesheet" href="../inventory/inventory-title.css" />
+    <link rel="stylesheet" href="../inventory/inventory-sort.css" />
+    <link rel="stylesheet" href="../inventory/inventory-car.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="header-logo-container">
+          <div class="header-logo-image">
+            <img src="../assets/car-logo.svg" alt="logo" />
+          </div>
+          <h2 class="header-logo-title">AutoDealer</h2>
+        </div>
+        <nav class="header-menu" role="navigation" aria-label="Main navigation">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li>
+              <a href="../inventory/inventory.html" class="active">Inventory</a>
+            </li>
+            <li><a href="#">Finance</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-buttons-container">
+          <div class="header-buttons-container-search">
+            <img src="../assets/search-btn.svg" alt="search-btn" />
+          </div>
+
+          <div class="header-buttons-container-heart">
+            <img src="../assets/heart.svg" alt="heart" />
+          </div>
+
+          <button class="header-buttons-container-button">
+            <p>Sign in</p>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="inventory-title-section">
+        <container class="inventory-title-container">
+          <div class="inventory-title-content">
+            <h1>Car Inventory</h1>
+            <p>Browse our complete selection of premium vehicles</p>
+          </div>
+          <div class="inventory-title-buttons">
+            <button class="grid-button">
+              <img src="../assets/grid-blue.svg" alt="grid-blue-button" />Grid
+            </button>
+            <button class="list-button">
+              <img src="../assets/list-grey.svg" alt="list-grey-button" />List
+            </button>
+          </div>
+        </container>
+      </section>
+      <section class="inventory-sort-section">
+        <container class="filter-container">
+          <div class="filter-form">
+            <div class="filter-group">
+              <label for="make">Make:</label>
+              <select id="make" class="filter-select" aria-label="Make select">
+                <option value="" aria-label="All Makes option">
+                  All Makes
+                </option>
+                <option value="toyota" aria-label="Toyota option">
+                  Toyota
+                </option>
+                <option value="honda" aria-label="Honda option">Honda</option>
+                <option value="tesla" aria-label="Tesla option">Tesla</option>
+                <option value="bmw" aria-label="BMW option">BMW</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="model">Model:</label>
+              <select
+                id="model"
+                class="filter-select"
+                aria-label="Model select"
+              >
+                <option value="" aria-label="All Models option">
+                  All Models
+                </option>
+                <option value="camry" aria-label="Camry option">Camry</option>
+                <option value="civic" aria-label="Civic option">Civic</option>
+                <option value="model3" aria-label="Model 3 option">
+                  Model 3
+                </option>
+                <option value="x3" aria-label="X3 option">X3</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="price">Price:</label>
+              <select
+                id="price"
+                class="filter-select filter-select-wide"
+                aria-label="Price select"
+              >
+                <option value="" aria-label="Any Price option">
+                  Any Price
+                </option>
+                <option value="0-25000" aria-label="0 - $25,000 option">
+                  $0 - $25,000
+                </option>
+                <option
+                  value="25000-40000"
+                  aria-label="$25,000 - $40,000 option"
+                >
+                  $25,000 - $40,000
+                </option>
+                <option
+                  value="40000-60000"
+                  aria-label="$40,000 - $60,000 option"
+                >
+                  $40,000 - $60,000
+                </option>
+                <option value="60000+" aria-label="$60,000+ option">
+                  $60,000+
+                </option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="year">Year:</label>
+              <select id="year" class="filter-select" aria-label="Year select">
+                <option value="" aria-label="Any Year option">Any Year</option>
+                <option value="2024" aria-label="2024 option">2024</option>
+                <option value="2023" aria-label="2023 option">2023</option>
+                <option value="2022" aria-label="2022 option">2022</option>
+                <option value="2021" aria-label="2021 option">2021</option>
+              </select>
+            </div>
+            <div class="filter-actions">
+              <button
+                class="apply-filters-btn"
+                aria-label="Apply Filters button"
+              >
+                Apply Filters
+              </button>
+              <button class="clear-all-link" aria-label="Clear All link">
+                Clear All
+              </button>
+            </div>
+          </div>
+        </container>
+        <div class="inventory-sort-price" aria-label="Inventory sort price">
+          <div
+            class="inventory-sort-price-content"
+            aria-label="Inventory sort price content"
+          >
+            <div
+              class="inventory-sort-price-content-p"
+              aria-label="Inventory sort price content p"
+            >
+              <p>Showing 1-12 of 247 vehicles</p>
+            </div>
+            <div
+              class="inventory-sort-price-content-select"
+              aria-label="Inventory sort price content select"
+            >
+              <label for="sort">Sort by:</label>
+              <select
+                id="sort"
+                class="filter-select"
+                aria-label="Sort by select"
+              >
+                <option value="" aria-label="Price: Low to High option">
+                  Price: Low to High
+                </option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="inventory-cars-section"
+        aria-label="Inventory cars section"
+      >
+        <container
+          class="inventory-cars-container"
+          aria-label="Inventory cars container"
+        >
+          <div class="cars-grid">
+            <!-- Toyota Camry Card -->
+            <div class="car-card" aria-label="Toyota Camry card">
+              <div class="car-image" aria-label="Toyota Camry image container">
+                <img
+                  src="../assets/inventory-camry.png"
+                  alt="2024 Toyota Camry LE"
+                  aria-label="Toyota Camry image"
+                />
+                <div class="car-badge certified">CERTIFIED</div>
+                <button
+                  class="car-favorite"
+                  aria-label="Toyota Camry favorite button"
+                >
+                  <img src="../assets/black-heart.svg" alt="heart" />
+                </button>
+              </div>
+              <div class="car-info" aria-label="Toyota Camry info">
+                <h3 class="car-title">2024 Toyota Camry LE</h3>
+                <div class="car-specs" aria-label="Toyota Camry specs">
+                  25,000 miles • Automatic • FWD
+                </div>
+                <div class="car-price-section">
+                  <div class="car-price" aria-label="Toyota Camry price">
+                    $24,995
+                  </div>
+                  <div
+                    class="car-monthly-payment"
+                    aria-label="Toyota Camry monthly payment"
+                  >
+                    Est. $399/mo
+                  </div>
+                </div>
+                <div class="car-actions">
+                  <a
+                    class="btn-view-details"
+                    href="../detials/detail.html"
+                    aria-label="Toyota Camry view details link"
+                  >
+                    View Details
+                  </a>
+                  <button
+                    class="btn-phone"
+                    aria-label="Toyota Camry phone button"
+                  >
+                    <img
+                      src="../assets/inventory-phone-black.svg"
+                      alt="phone-black-button"
+                    />
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Honda CR-V Card -->
+            <div class="car-card">
+              <div class="car-image">
+                <img
+                  src="../assets/inventory-honda.png"
+                  alt="2023 Honda CR-V EX"
+                />
+                <div class="car-badge low-miles">LOW MILES</div>
+                <button class="car-favorite">
+                  <img src="../assets/black-heart.svg" alt="heart" />
+                </button>
+              </div>
+              <div class="car-info">
+                <h3 class="car-title">2023 Honda CR-V EX</h3>
+                <div class="car-specs">18,500 miles • CVT • AWD</div>
+                <div class="car-price-section">
+                  <div class="car-price">$28,750</div>
+                  <div class="car-monthly-payment">Est. $459/mo</div>
+                </div>
+                <div class="car-actions">
+                  <a
+                    href="#"
+                    class="btn-view-details"
+                    aria-label="Honda CR-V view details button"
+                  >
+                    View Details
+                  </a>
+                  <button
+                    class="btn-phone"
+                    aria-label="Honda CR-V phone button"
+                  >
+                    <img
+                      src="../assets/inventory-phone-black.svg"
+                      alt="phone-black-button"
+                    />
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tesla Model 3 Card -->
+
+            <div class="car-card" aria-label="Tesla Model 3 card">
+              <div class="car-image" aria-label="Tesla Model 3 image container">
+                <img
+                  src="../assets/inventory-tesla.png"
+                  alt="2024 Toyota Camry LE"
+                  aria-label="Tesla Model 3 image"
+                />
+                <div class="car-badge electric">ELECTRIC</div>
+                <button
+                  class="car-favorite"
+                  aria-label="Tesla Model 3 favorite button"
+                >
+                  <img src="../assets/black-heart.svg" alt="heart" />
+                </button>
+              </div>
+              <div class="car-info" aria-label="Tesla Model 3 info">
+                <h3 class="car-title" aria-label="Tesla Model 3 title">
+                  2024 Tesla Model 3
+                </h3>
+                <div class="car-specs" aria-label="Tesla Model 3 specs">
+                  12,000 miles • Electric • RWD
+                </div>
+                <div class="car-price-section">
+                  <div class="car-price" aria-label="Tesla Model 3 price">
+                    $42,990
+                  </div>
+                  <div
+                    class="car-monthly-payment"
+                    aria-label="Tesla Model 3 monthly payment"
+                  >
+                    Est. $689/mo
+                  </div>
+                </div>
+                <div class="car-actions" aria-label="Tesla Model 3 actions">
+                  <a
+                    href="#"
+                    class="btn-view-details"
+                    aria-label="Tesla Model 3 view details button"
+                  >
+                    View Details
+                  </a>
+                  <button
+                    class="btn-phone"
+                    aria-label="Tesla Model 3 phone button"
+                  >
+                    <img
+                      src="../assets/inventory-phone-black.svg"
+                      alt="phone-black-button"
+                    />
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- BMW X3 Card -->
+
+            <div class="car-card" aria-label="BMW X3 card">
+              <div class="car-image" aria-label="BMW X3 image container">
+                <img src="../assets/bmw.png" alt="2024 Toyota Camry LE" />
+                <div class="car-badge luxury" aria-label="BMW X3 luxury badge">
+                  LUXURY
+                </div>
+                <button
+                  class="car-favorite"
+                  aria-label="BMW X3 favorite button"
+                >
+                  <img src="../assets/black-heart.svg" alt="heart" />
+                </button>
+              </div>
+              <div class="car-info" aria-label="BMW X3 info">
+                <h3 class="car-title" aria-label="BMW X3 title">
+                  2023 BMW X3 xDrive30i
+                </h3>
+                <div class="car-specs" aria-label="BMW X3 specs">
+                  22,000 miles • Automatic • AWD
+                </div>
+                <div class="car-price-section">
+                  <div class="car-price" aria-label="BMW X3 price">$38,900</div>
+                  <div
+                    class="car-monthly-payment"
+                    aria-label="BMW X3 monthly payment"
+                  >
+                    Est. $622/mo
+                  </div>
+                </div>
+                <div class="car-actions" aria-label="BMW X3 actions">
+                  <a
+                    href="#"
+                    class="btn-view-details"
+                    aria-label="BMW X3 view details button"
+                  >
+                    View Details
+                  </a>
+                  <button class="btn-phone" aria-label="BMW X3 phone button">
+                    <img
+                      src="../assets/inventory-phone-black.svg"
+                      alt="phone-black-button"
+                    />
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ford  Card -->
+
+            <div class="car-card" aria-label="Ford F-150 card">
+              <div class="car-image" aria-label="Ford F-150 image container">
+                <img src="../assets/ford.png" alt="2024 Toyota Camry LE" />
+                <div class="car-badge four-wheel-drive">4WD</div>
+                <button
+                  class="car-favorite"
+                  aria-label="Ford F-150 favorite button"
+                >
+                  <img src="../assets/black-heart.svg" alt="heart" />
+                </button>
+              </div>
+              <div class="car-info" aria-label="Ford F-150 info">
+                <h3 class="car-title" aria-label="Ford F-150 title">
+                  2024 Ford F-150 XLT
+                </h3>
+                <div class="car-specs" aria-label="Ford F-150 specs">
+                  15,000 miles • Automatic • 4WD
+                </div>
+                <div class="car-price-section">
+                  <div class="car-price" aria-label="Ford F-150 price">
+                    $45,500
+                  </div>
+                  <div
+                    class="car-monthly-payment"
+                    aria-label="Ford F-150 monthly payment"
+                  >
+                    Est. $728/mo
+                  </div>
+                </div>
+                <div class="car-actions" aria-label="Ford F-150 actions">
+                  <a
+                    href="#"
+                    class="btn-view-details"
+                    aria-label="Ford F-150 view details button"
+                  >
+                    View Details
+                  </a>
+                  <button
+                    class="btn-phone"
+                    aria-label="Ford F-150 phone button"
+                  >
+                    <img
+                      src="../assets/inventory-phone-black.svg"
+                      alt="phone-black-button"
+                    />
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mercedes-Benz C-Class Card -->
+            <div class="car-card" aria-label="Mercedes-Benz C-Class card">
+              <div
+                class="car-image"
+                aria-label="Mercedes-Benz C-Class image container"
+              >
+                <img src="../assets/mercedes.png" alt="2024 Toyota Camry LE" />
+                <div class="car-badge premium">PREMIUM</div>
+                <button class="car-favorite">
+                  <img src="../assets/black-heart.svg" alt="heart" />
+                </button>
+              </div>
+              <div class="car-info" aria-label="Mercedes-Benz C-Class info">
+                <h3 class="car-title" aria-label="Mercedes-Benz C-Class title">
+                  2023 Mercedes C300
+                </h3>
+                <div class="car-specs" aria-label="Mercedes-Benz C-Class specs">
+                  19,500 miles • Automatic • AWD
+                </div>
+                <div class="car-price-section">
+                  <div
+                    class="car-price"
+                    aria-label="Mercedes-Benz C-Class price"
+                  >
+                    $41,750
+                  </div>
+                  <div
+                    class="car-monthly-payment"
+                    aria-label="Mercedes-Benz C-Class monthly payment"
+                  >
+                    Est. $667/mo
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </container>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Details</title>
+    <link rel="stylesheet" href="../reset.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../index.css" />
+    <link rel="stylesheet" href="../header.css" />
+    <link rel="stylesheet" href="../detials/detail.css" />
+    <link rel="stylesheet" href="./breadcrumb.css" />
+    <link rel="stylesheet" href="./specification.css" />
+    <link rel="stylesheet" href="./features.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="header-logo-container">
+          <div class="header-logo-image">
+            <img src="../assets/car-logo.svg" alt="logo" />
+          </div>
+          <h2 class="header-logo-title">AutoDealer</h2>
+        </div>
+        <nav class="header-menu" role="navigation" aria-label="Main navigation">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li>
+              <a href="../inventory/inventory.html" aria-label="Inventory"
+                >Inventory</a
+              >
+            </li>
+            <li><a href="#">Finance</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-buttons-container">
+          <div class="header-buttons-container-search">
+            <img src="../assets/search-btn.svg" alt="search-btn" />
+          </div>
+
+          <div class="header-buttons-container-heart">
+            <img src="../assets/heart.svg" alt="heart" />
+          </div>
+
+          <button class="header-buttons-container-button">
+            <p>Sign in</p>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="breadcrumb" aria-label="Breadcrumb">
+        <div class="breadcrumb-container">
+          <ul class="breadcrumb-list">
+            <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+            <li class="breadcrumb-sep">›</li>
+            <li class="breadcrumb-item">
+              <a href="../inventory/inventory.html">Inventory</a>
+            </li>
+            <li class="breadcrumb-sep">›</li>
+            <li class="breadcrumb-item breadcrumb-current-page">
+              2024 Toyota Camry LE
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="detail-section">
+        <div class="detail-section-container">
+          <div class="detail-section-img-container">
+            <div class="main-image-container">
+              <img src="../assets/camry-detail.png" alt="camry-detail" />
+              <span class="premium-badge">Premium</span>
+            </div>
+            <img
+              src="../assets/front-camry.png"
+              class="detail-section-img"
+              alt="camry-detail"
+            />
+            <img
+              src="../assets/side-camry.png"
+              class="detail-section-img"
+              alt="camry-detail"
+            />
+            <img
+              src="../assets/back-camry.png"
+              class="detail-section-img"
+              alt="camry-detail"
+            />
+            <img
+              src="../assets/inside-camry.png"
+              class="detail-section-img"
+              alt="camry-detail"
+            />
+          </div>
+
+          <div class="detail-section-info-container-container">
+            <div class="detail-section-info-container">
+              <div class="detail-badges">
+                <span class="badge badge-success">Certified</span>
+                <span class="badge badge-info">Low Mileage</span>
+              </div>
+              <h1 class="detail-title">2024 Toyota Camry LE</h1>
+              <ul class="detail-specs" aria-label="Vehicle specifications">
+                <li>
+                  <img src="../assets/miles.svg" alt="miles" />
+                  <span>25,000 miles</span>
+                </li>
+                <li>
+                  <img src="../assets/automatic.svg" alt="automatic" />
+                  <span>Automatic</span>
+                </li>
+                <li>
+                  <img src="../assets/fwd.svg" alt="fwd" />
+                  <span>FWD</span>
+                </li>
+              </ul>
+              <div class="detail-price">
+                <div class="price-now">$24,995</div>
+                <div class="price-old">$27,995</div>
+                <div class="price-month">Est. $399/mo</div>
+              </div>
+              <div class="detail-ctas">
+                <a
+                  class="btn btn-primary"
+                  href="../buy-now/buynow.html"
+                  style="text-decoration: none"
+                >
+                  <img
+                    src="../assets/buy-now.svg"
+                    alt="cart"
+                    class="btn-icon"
+                  />
+                  <span>Buy Now</span>
+                </a>
+                <a
+                  class="btn btn-secondary"
+                  href="../schedule-test-drive/schedule-test-drive.html"
+                >
+                  <img
+                    src="../assets/calendar.svg"
+                    alt="calendar"
+                    class="btn-icon"
+                  />
+                  <span class="btn-text">Schedule Test Drive</span>
+                </a>
+              </div>
+              <div class="detail-actions">
+                <button
+                  class="btn-action btn-action-save"
+                  aria-label="Save listing"
+                >
+                  <img
+                    src="../assets/detail-black-heart.svg"
+                    alt="heart"
+                    class="btn-icon"
+                  />
+                  <span>Save</span>
+                </button>
+                <button
+                  class="btn-action btn-action-share"
+                  aria-label="Share listing"
+                >
+                  <img
+                    src="../assets/share-black.svg"
+                    alt="share"
+                    class="btn-icon"
+                  />
+                  <span>Share</span>
+                </button>
+              </div>
+            </div>
+            <div
+              class="detail-section-contact-container"
+              aria-label="Contact dealer"
+            >
+              <h2 class="contact-title">Contact Dealer</h2>
+              <ul class="contact-list">
+                <li>
+                  <div class="contact-icon-container">
+                    <img
+                      src="../assets/detail-blue-phone.svg"
+                      alt="phone-icon"
+                      class="contact-icon"
+                    />
+                  </div>
+
+                  <span class="contact-text"> (555) 123-4567</span>
+                </li>
+                <li>
+                  <div class="contact-icon-container">
+                    <img
+                      src="../assets/detail-message-blue.svg"
+                      alt="email-icon"
+                      class="contact-icon"
+                    />
+                  </div>
+                  <span class="contact-text">sales@autodealer.com</span>
+                </li>
+                <li>
+                  <div class="contact-icon-container">
+                    <img
+                      src="../assets/detail-pin-blue.svg"
+                      alt="location-icon"
+                      class="contact-icon"
+                    />
+                  </div>
+                  <span class="contact-text">123 Auto Street, City, State</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="Vehicle-Specifications section">
+        <div class="specifications-container-title">
+          <h2 class="specifications-title">Vehicle Specifications</h2>
+        </div>
+        <div class="specifications-container">
+          <div class="spec-card">
+            <div class="spec-icon engine-icon">
+              <img src="../assets/question-mark.svg" alt="engine" />
+            </div>
+            <h3 class="spec-title">Engine & Performance</h3>
+            <div class="spec-list">
+              <div class="spec-item">
+                <span class="spec-label">Engine</span>
+                <span class="spec-value">2.5L 4-Cylinder</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Horsepower</span>
+                <span class="spec-value">203 HP</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Transmission</span>
+                <span class="spec-value">8-Speed Auto</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Drivetrain</span>
+                <span class="spec-value">FWD</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Fuel Economy Card -->
+          <div class="spec-card">
+            <div class="spec-icon fuel-icon">
+              <img src="../assets/fuel.svg" alt="fuel" />
+            </div>
+            <h3 class="spec-title">Fuel Economy</h3>
+            <div class="spec-list">
+              <div class="spec-item">
+                <span class="spec-label">City MPG</span>
+                <span class="spec-value">28 MPG</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Highway MPG</span>
+                <span class="spec-value">39 MPG</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Combined MPG</span>
+                <span class="spec-value">32 MPG</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Tank Size</span>
+                <span class="spec-value">14.5 gal</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dimensions Card -->
+          <div class="spec-card">
+            <div class="spec-icon dimensions-icon">
+              <img src="../assets/dimensions.svg" alt="dimensions" />
+            </div>
+            <h3 class="spec-title">Dimensions</h3>
+            <div class="spec-list">
+              <div class="spec-item">
+                <span class="spec-label">Length</span>
+                <span class="spec-value">192.7 in</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Width</span>
+                <span class="spec-value">72.4 in</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Height</span>
+                <span class="spec-value">56.9 in</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Cargo Space</span>
+                <span class="spec-value">15.1 cu ft</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="Features section">
+        <div class="features-container">
+          <h2 class="features-main-title">Standard Features</h2>
+
+          <div class="features-categories">
+            <!-- Safety & Security Category -->
+            <div class="feature-category">
+              <div class="feature-category-header">
+                <div class="feature-category-icon safety-icon">
+                  <img src="../assets/safety.svg" alt="Safety & Security" />
+                </div>
+                <h3 class="feature-category-title">Safety & Security</h3>
+              </div>
+              <ul class="feature-list">
+                <li class="feature-item">
+                  <span class="feature-checkmark-container">
+                    <span class="feature-checkmark">
+                      <img
+                        src="../assets/detail-done.svg"
+                        alt="done"
+                        class="feature-checkmark-icon"
+                      />
+                    </span>
+                  </span>
+                  <span class="feature-text">Toyota Safety Sense 2.0</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-checkmark-container">
+                    <span class="feature-checkmark">
+                      <img
+                        src="../assets/detail-done.svg"
+                        alt="done-icon"
+                        class="feature-checkmark-icon"
+                      />
+                    </span>
+                  </span>
+                  <span class="feature-text">Pre-Collision System</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-checkmark-container">
+                    <span class="feature-checkmark">
+                      <img
+                        src="../assets/detail-done.svg"
+                        alt="done-icon"
+                        class="feature-checkmark-icon"
+                      />
+                    </span>
+                  </span>
+                  <span class="feature-text">Lane Departure Alert</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-checkmark-container">
+                    <span class="feature-checkmark">
+                      <img
+                        src="../assets/detail-done.svg"
+                        alt="done-icon"
+                        class="feature-checkmark-icon"
+                      />
+                    </span>
+                  </span>
+                  <span class="feature-text">Automatic High Beams</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Technology Category -->
+            <div class="feature-category">
+              <div class="feature-category-header">
+                <div class="feature-category-icon technology-icon">
+                  <img src="../assets/technology.svg" alt="Technology" />
+                </div>
+                <h3 class="feature-category-title">Technology</h3>
+              </div>
+              <ul class="feature-list">
+                <li class="feature-item">
+                  <span class="feature-checkmark-container">
+                    <span class="feature-checkmark">
+                      <img
+                        src="../assets/detail-done.svg"
+                        alt="done-icon"
+                        class="feature-checkmark-icon"
+                      />
+                    </span>
+                  </span>
+                  <span class="feature-text">8-inch Touchscreen</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-checkmark-container">
+                    <span class="feature-checkmark">
+                      <img
+                        src="../assets/detail-done.svg"
+                        alt="done-icon"
+                        class="feature-checkmark-icon"
+                      />
+                    </span>
+                  </span>
+                  <span class="feature-text">Apple CarPlay</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-checkmark"
+                    ><img
+                      src="../assets/detail-done.svg"
+                      alt="done-icon"
+                      class="feature-checkmark-icon"
+                  /></span>
+                  <span class="feature-text">Android Auto</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-checkmark"
+                    ><img
+                      src="../assets/detail-done.svg"
+                      alt="done-icon"
+                      class="feature-checkmark-icon"
+                  /></span>
+                  <span class="feature-text">Bluetooth Connectivity</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Comfort Category -->
+            <div class="feature-category">
+              <div class="feature-category-header">
+                <div class="feature-category-icon comfort-icon">
+                  <img src="../assets/comfort.svg" alt="Comfort" />
+                </div>
+                <h3 class="feature-category-title">Comfort</h3>
+              </div>
+              <ul class="feature-list">
+                <li class="feature-item">
+                  <span class="feature-checkmark"
+                    ><img
+                      src="../assets/detail-done.svg"
+                      alt="done-icon"
+                      class="feature-checkmark-icon"
+                  /></span>
+                  <span class="feature-text">Dual-Zone Climate Control</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-checkmark"
+                    ><img
+                      src="../assets/detail-done.svg"
+                      alt="done-icon"
+                      class="feature-checkmark-icon"
+                  /></span>
+                  <span class="feature-text">Power Driver Seat</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-checkmark"
+                    ><img
+                      src="../assets/detail-done.svg"
+                      alt="done-icon"
+                      class="feature-checkmark-icon"
+                  /></span>
+                  <span class="feature-text">Keyless Entry</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-checkmark"
+                    ><img
+                      src="../assets/detail-done.svg"
+                      alt="done-icon"
+                      class="feature-checkmark-icon"
+                  /></span>
+                  <span class="feature-text">Push Button Start</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

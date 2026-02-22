@@ -1,0 +1,203 @@
+@media (min-width: 320px) {
+  .Vehicle-Specifications {
+    padding: 100px 0;
+    background-color: #f8f9fa;
+  }
+
+  .specifications-container {
+    max-width: 1216px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+  }
+
+  .specifications-container-title {
+    padding: 13px 20px;
+    max-width: 1216px;
+    margin: 0 auto;
+  }
+  .specifications-title {
+    font-size: 30px;
+    font-weight: 700;
+    color: rgba(17, 24, 39, 1);
+    line-height: 36px;
+  }
+
+  .spec-card {
+    margin-top: 35px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 32px 32px 32px 32px;
+    transition: box-shadow 0.3s ease;
+    box-shadow: 0px 4px 6px -4px rgba(0, 0, 0, 0.1),
+      0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+    height: 450px;
+  }
+
+  .spec-card:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  }
+
+  .spec-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+  }
+
+  .engine-icon {
+    background-color: #e3f2fd;
+    color: #1976d2;
+  }
+
+  .fuel-icon {
+    background-color: #e8f5e8;
+    color: #388e3c;
+  }
+
+  .dimensions-icon {
+    background-color: #f3e5f5;
+    color: #7b1fa2;
+  }
+
+  .spec-title {
+    padding-top: 5px;
+    font-size: 20px;
+    font-weight: 700;
+    color: rgba(17, 24, 39, 1);
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin: 0 0 20px 0;
+    line-height: 28px;
+  }
+
+  .spec-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .spec-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 0;
+    border-bottom: 1px solid #e9ecef;
+  }
+
+  .spec-item:last-child {
+    border-bottom: none;
+  }
+
+  .spec-label {
+    padding-left: 5px;
+    font-size: 16px;
+    font-weight: 500;
+    color: rgba(75, 85, 99, 1);
+    letter-spacing: 0%;
+    vertical-align: middle;
+    line-height: 24px;
+  }
+
+  .spec-value {
+    font-size: 16px;
+    font-weight: 600;
+    color: rgba(17, 24, 39, 1);
+    letter-spacing: 0%;
+    vertical-align: middle;
+    line-height: 24px;
+    text-align: right;
+  }
+}
+
+@media (min-width: 450px) {
+  .vehicle-specifications {
+    padding: 100px 0;
+  }
+  .specifications-container-title {
+    padding: 12px 20px;
+  }
+
+  .spec-card {
+    height: 399px;
+    padding: 33px 24px 32px 34px;
+    margin-top: 32px;
+  }
+
+  .spec-icon {
+    margin-bottom: 10px;
+  }
+
+  .spec-title {
+    padding-top: 16px;
+  }
+
+  .spec-list {
+    gap: 5px;
+  }
+}
+
+@media (min-width: 800px) {
+  .specifications-container {
+    padding: 0px 25px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 18px;
+  }
+
+  .specifications-container-title {
+    padding-top: 25px;
+    padding-left: 28px;
+  }
+
+  .spec-card {
+    padding: 33px 40px 32px 34px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .specifications-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 29px;
+    padding: 1px 31px;
+  }
+  .specifications-container-title {
+    padding-top: 27px;
+    padding-left: 33px;
+  }
+  .spec-card {
+    max-width: 298.66px;
+    padding: 27px 28px 32px 36px;
+  }
+  .spec-item {
+    padding: 16px 0px;
+  }
+
+  .spec-list {
+    gap: 0px;
+  }
+}
+
+@media (min-width: 1920px) {
+  .specifications-container {
+    max-width: 1260px;
+    padding: 0px 25px;
+  }
+
+  .specifications-container-title {
+    padding-top: 21px;
+    padding-left: 3px;
+  }
+
+  .spec-card {
+    max-width: 384px;
+    padding: 33px 30px 32px 34px;
+    gap: 20px;
+  }
+}
